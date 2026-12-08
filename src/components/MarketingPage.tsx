@@ -615,7 +615,7 @@ function Footer() {
         <div>
           <h4 className="font-display text-lg font-bold text-white">Contact Us</h4>
           <ul className="mt-4 space-y-2 text-sm">
-            <li> 🏠 1551,Near ranga bomma Center,Water Tank Rd,New Rajiv Nagar,Ajith Singh Nagar,Vijayawada,Andhra Pradesh-520015
+            <li> 🏠 1551,Water Tank Rd,New Rajiv Nagar,Ajith Singh Nagar,Vijayawada,Andhra Pradesh-520015
             </li>
             
             <li>
@@ -625,14 +625,16 @@ function Footer() {
               <li key={h}>🕗 {h}</li>
             ))}
           </ul>
-        </div>     
-        <img
+        </div> 
+        <div>
+       <a href="https://maps.app.goo.gl/DstxXbdgADt4oPg38" target="_blank"  rel="noopener noreferrer" > 
+         <img
             src={img('location.png', 400)}
             alt="Find our location on Google Maps"
             loading="lazy"
             className="w-48 rounded-xl"
-          />
-         <a href="https://maps.app.goo.gl/DstxXbdgADt4oPg38" target="_blank"  rel="noopener noreferrer" > </a> 
+          /> </a> 
+      </div>
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-2 border-t border-white/10 px-5 pt-6 text-xs sm:flex-row">
         <p>© {new Date().getFullYear()} {site.name}. All Rights Reserved.</p>
