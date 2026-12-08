@@ -615,9 +615,8 @@ function Footer() {
         <div>
           <h4 className="font-display text-lg font-bold text-white">Contact Us</h4>
           <ul className="mt-4 space-y-2 text-sm">
-            <li> 🏠 1551,Water Tank Rd,New Rajiv Nagar,Ajith Singh Nagar,Vijayawada,Andhra Pradesh-520015
-            </li>
-            
+            <li> 🏠 1551,New Rajiv Nagar,Ajith Singh Nagar, Vijayawada, Andhra Pradesh-520015
+            </li>            
             <li>
               📞 <a href={`tel:${site.phone}`} className="hover:text-brand-orange-light">{site.phoneDisplay}</a>
             </li>
@@ -625,11 +624,9 @@ function Footer() {
               <li key={h}>🕗 {h}</li>
             ))}
           </ul>
-        </div> 
-        <div>
-       <a href="https://maps.app.goo.gl/DstxXbdgADt4oPg38" target="_blank"  rel="noopener noreferrer" > 
+        <a href="https://maps.app.goo.gl/DstxXbdgADt4oPg38" target="_blank"  rel="noopener noreferrer" > 
          <img
-            src={img('location.png', 400)}
+            src={img('location.png', 500)}
             alt="Find our location on Google Maps"
             loading="lazy"
             className="w-48 rounded-xl"
