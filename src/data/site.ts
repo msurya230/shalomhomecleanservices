@@ -9,6 +9,7 @@ export const site = {
   description:
     'Shalom Home Cleaning Services offers professional home deep cleaning, kitchen, bathroom, sofa, office and pest control services. Call 9100146148 to book.',
   phone: '9100146148',
+  phone: '7981339962',
   phoneDisplay: '+91 91001 46148',
   whatsapp: '919100146148',
   hours: ['Mon – Sat: 8:00 AM – 8:00 PM', 'Sunday: 9:00 AM – 6:00 PM'],
@@ -88,6 +89,13 @@ export const services = [
     description:
       'Safe, effective treatment for cockroaches, ants, termites, mosquitoes and rodents — family and pet friendly.',
   },
+  {
+    title: 'Ac Cleaning',
+    icon: '🛡️',
+    image: 'acclean.png',
+    description:
+      'Keep your home cool and comfortable with our professional AC services. Our trained technicians handle installation, servicing for all major AC brands.',
+  },
 ]
 
 export const aboutFeatures = [
@@ -137,6 +145,7 @@ export const gallery = [
   { image: 'floor.png', label: 'Floor Polishing' },
   { image: 'office.png', label: 'Office Cleaning' },
   { image: 'pest.png', label: 'Pest Control' },
+  { image: 'acclean.png', label: 'Ac Cleaning' },
 ]
 
 // Sample testimonials — replace with real customer reviews.
