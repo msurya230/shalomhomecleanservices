@@ -615,8 +615,9 @@ function Footer() {
         <div>
           <h4 className="font-display text-lg font-bold text-white">Contact Us</h4>
           <ul className="mt-4 space-y-2 text-sm">
-            <li> 🏠 1551,Near ranga bomma Center,Water Tank Rd,New Rajiv Nagar,Payakapuram,Ajith Singh Nagar,Vijayawada,Andhra Pradesh-520015
+            <li> 🏠 1551,Near ranga bomma Center,Water Tank Rd,New Rajiv Nagar,Ajith Singh Nagar,Vijayawada,Andhra Pradesh-520015
             </li>
+            
             <li>
               📞 <a href={`tel:${site.phone}`} className="hover:text-brand-orange-light">{site.phoneDisplay}</a>
             </li>
@@ -624,8 +625,11 @@ function Footer() {
               <li key={h}>🕗 {h}</li>
             ))}
           </ul>
-          <div class="map-container">
-          <iframe src="https://www.google.com/maps/place/16%C2%B033'16.7%22N+80%C2%B039'03.7%22E/@16.554628,80.6503693,19z/data=!3m1!4b1!4m13!1m8!3m7!1s0x3a35e574737497e1:0x8c87321951fa3d12!2s1547A,+Water+Tank+Rd,+Kavithas,+Payakapuram,+Payikapuram,+Andhra+Pradesh+520015!3b1!8m2!3d16.5547711!4d80.6508815!16s%2Fg%2F11ljvmsy2q!3m3!8m2!3d16.554628!4d80.651013?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" allowfullscreen="" loading="lazy"></iframe>
+         
+          
+        </div>       
+         <div class="map-container">
+          <iframe src="https://maps.app.goo.gl/DstxXbdgADt4oPg38" allowfullscreen="" loading="lazy"></iframe>
           </div>
         </div>
       </div>
