@@ -624,7 +624,7 @@ function Footer() {
               <li key={h}>🕗 {h}</li>
             ))}
           </ul>
-        <a href="https://maps.app.goo.gl/DstxXbdgADt4oPg38" target="_blank"  rel="noopener noreferrer" > 
+        <a href="https://www.google.com/maps/place/16%C2%B033'17.6%22N+80%C2%B039'04.0%22E/@16.5563082,80.6477851,17z/data=!4m4!3m3!8m2!3d16.5548889!4d80.6511111?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank"  rel="noopener noreferrer" > 
          <img
             src={img('location.png', 500)}
             alt="Find our location on Google Maps"
@@ -636,8 +636,7 @@ function Footer() {
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-2 border-t border-white/10 px-5 pt-6 text-xs sm:flex-row">
         <p>© {new Date().getFullYear()} {site.name}. All Rights Reserved.</p>
         <p>
-          Made with <span className="text-brand-orange">♥</span> for clean &
-          peaceful homes
+          Made with <span className="text-brand-orange">♥</span> for clean &  peaceful homes
         </p>
       </div>
     </footer>
