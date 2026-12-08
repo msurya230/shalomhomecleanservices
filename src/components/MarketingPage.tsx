@@ -587,8 +587,8 @@ function Footer() {
           <li><a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="Twitter (opens in a new tab)" title="Twitter" class="grid h-11 w-11 place-items-center rounded-full bg-white/15 text-white ring-1 ring-white/20 transition hover:-translate-y-0.5 hover:ring-transparent motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:bg-black"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.58-6.63 7.58H.48l8.6-9.83L0 1.15h7.59l5.24 6.93 6.07-6.93Zm-1.29 19.5h2.04L6.48 3.24H4.3l13.31 17.41Z"></path></svg></a></li>
         </ul>
         </div>
-         </div> 
-        <div>
+       </div> 
+      <div>
           <h4 className="font-display text-lg font-bold text-white">Quick Links</h4>
           <ul className="mt-4 space-y-2 text-sm">
             {nav.map((n) => (
@@ -625,13 +625,14 @@ function Footer() {
               <li key={h}>🕗 {h}</li>
             ))}
           </ul>
-         
-          
-        </div>       
-         <div class="map-container">
-          <iframe src="https://maps.app.goo.gl/DstxXbdgADt4oPg38" allowfullscreen="" loading="lazy"></iframe>
-          </div>
-        </div>
+        </div>     
+        <img
+            src={img('location.png', 400)}
+            alt="Find our location on Google Maps"
+            loading="lazy"
+            className="w-48 rounded-xl"
+          />
+         <a href="https://maps.app.goo.gl/DstxXbdgADt4oPg38" target="_blank"  rel="noopener noreferrer" > </a> 
       </div>
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-2 border-t border-white/10 px-5 pt-6 text-xs sm:flex-row">
         <p>© {new Date().getFullYear()} {site.name}. All Rights Reserved.</p>
