@@ -3,19 +3,41 @@ import { bookingForm, propertyTypes, services, site } from '../data/site'
 
 type State = 'idle' | 'pending' | 'success' | 'error'
 
+function whatsappUrl(data: FormData) {
+  const field = (key: string) => String(data.get(key) ?? '').trim()
+  const lines = [
+    '*New Booking Request — Shalom Home Cleaning*',
+    '',
+    `*Name:* ${field('name')}`,
+    `*Phone:* ${field('phone')}`,
+    `*Service:* ${field('service')}`,
+    `*Property:* ${field('property')}`,
+  ]
+  if (field('date')) lines.push(`*Preferred Date:* ${field('date')}`)
+  if (field('message')) lines.push(`*Message / Address:* ${field('message')}`)
+  return `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(lines.join('\n'))}`
+}
+
 export function EnquiryForm() {
   const [state, setState] = useState<State>('idle')
   const submitting = useRef(false)
+  const [whatsappLink, setWhatsappLink] = useState('')
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (submitting.current || state === 'success') return
+    const data = new FormData(event.currentTarget)
+    if (String(data.get('bot-field') ?? '')) return
+    // Open WhatsApp synchronously, inside the click, so popup blockers allow it.
+    const waUrl = whatsappUrl(data)
+    const waWindow = window.open(waUrl, '_blank')
+    if (waWindow) waWindow.opener = null
     const body = new URLSearchParams()
-    new FormData(event.currentTarget).forEach((value, key) =>
-      body.append(key, String(value)),
-    )
+    data.forEach((value, key) => body.append(key, String(value)))
     submitting.current = true
     setState('pending')
+    // Also keep a copy of the request in Netlify Forms. WhatsApp is the main
+    // channel, so a failed save does not block the customer.
     try {
       const response = await fetch(bookingForm.endpoint, {
         method: 'POST',
@@ -25,12 +47,15 @@ export function EnquiryForm() {
       })
       if (!response.ok || /\bdata-netlify\s*=/i.test(await response.text()))
         throw new Error('Booking was not accepted')
-      setState('success')
     } catch {
-      setState('error')
+      // ignore: the WhatsApp message carries the booking
     } finally {
       submitting.current = false
     }
+    setWhatsappLink(waUrl)
+    setState('success')
+    // If the popup was blocked, send the visitor to WhatsApp in this tab.
+    if (!waWindow) window.location.href = waUrl
   }
 
   if (state === 'success') {
@@ -46,9 +71,19 @@ export function EnquiryForm() {
           Thank you!
         </h3>
         <p className="text-slate-600 mb-6 max-w-sm">
-          Your booking request was received. Our team will call you back
-          shortly to confirm the date, time and price.
+          Your booking details are ready in WhatsApp. Just tap <b>Send</b> in
+          the chat and our team will confirm the date, time and price shortly.
         </p>
+        {whatsappLink && (
+          <a
+            href={whatsappLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary mb-4 !bg-[#25D366]"
+          >
+            💬 Open WhatsApp again
+          </a>
+        )}
         <button
           type="button"
           className="font-semibold text-brand-blue underline"
@@ -181,7 +216,7 @@ export function EnquiryForm() {
         </div>
         <div className="sm:col-span-2">
           <button type="submit" className="btn-primary w-full">
-            {state === 'pending' ? 'Sending…' : 'Send Booking Request →'}
+            {state === 'pending' ? 'Opening WhatsApp…' : 'Send Booking Request →'}
           </button>
         </div>
       </fieldset>
