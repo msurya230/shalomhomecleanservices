@@ -84,7 +84,7 @@ function Header() {
             📞 {site.phone}
           </a>
            <a
-            href={`tel:${site.email}`}
+            href={`mailto:${site.email}`}
             className="hidden sm:inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-blue to-brand-blue-dark px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-brand-blue/30 transition hover:-translate-y-0.5"
           >
             📞 {site.email}
