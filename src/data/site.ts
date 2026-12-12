@@ -2,7 +2,6 @@
 
 export const img = (file: string, width: number) =>
   `/.netlify/images?url=/img/${file}&w=${width}&fm=webp&q=80`
-
 export const site = {
   name: 'Shalom Home Cleaning Services',
   shortName: 'Shalom',
