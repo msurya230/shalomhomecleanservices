@@ -10,8 +10,8 @@ export const site = {
     'Shalom Home Cleaning Services offers professional home deep cleaning, kitchen, bathroom, sofa, office and pest control services. Call 9100146148 to book.',
   phone: '9100146148',
   phoneDisplay: '+91 91001 46148',
-  whatsapp: '919100146148',
-  hours: ['Mon – Sat: 8:00 AM – 8:00 PM', 'Sunday: 8:00 AM – 8:00 PM'],
+  whatsapp: '918333048184',
+  hours: ['Mon – Sun: 8:00 AM – 8:00 PM'],
   serviceArea: 'Homes, apartments, villas & offices in and around Vijayawada city and at your locations',
 }
 
