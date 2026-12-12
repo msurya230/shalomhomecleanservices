@@ -12,6 +12,7 @@ export const site = {
   phoneDisplay: '+91 91001 46148',
   whatsapp: '919100146148',
   hours: ['Mon – Sat: 8:00 AM – 8:00 PM','Sun: 8:00 AM – 8:00 PM'],
+  email: 'surya.james2007@gmail.com',
   serviceArea: 'Homes, apartments, villas & offices in and around Vijayawada city and at your locations',
 }
 
