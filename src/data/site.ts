@@ -1,7 +1,7 @@
 // All editable business content for the Shalom Home Cleaning Services site lives here.
 
 export const img = (file: string, width: number) =>
-  `/.netlify/images?url=/img/${file}&w=${width}&fm=webp&q=80`,
+  `/.netlify/images?url=/img/${file}&w=${width}&fm=webp&q=80`
 
 export const site = {
   name: 'Shalom Home Cleaning Services',
