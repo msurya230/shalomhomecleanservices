@@ -637,7 +637,7 @@ function Footer() {
           </ul>
         <a href="https://www.google.com/maps/place/Shalom+Home+%2F+House+Cleaning+Services+in+vijayawada/@16.5463085,80.6382502,20.53z/data=!4m14!1m7!3m6!1s0x3a35ef54797a4d37:0xa41a2b283a8b21e0!2sShalom+Home+%2F+House+Cleaning+Services+in+vijayawada!8m2!3d16.5462918!4d80.6384274!16s%2Fg%2F11_28vvkqw!3m5!1s0x3a35ef54797a4d37:0xa41a2b283a8b21e0!8m2!3d16.5462918!4d80.6384274!16s%2Fg%2F11_28vvkqw?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank"  rel="noopener noreferrer" > 
          <img
-            src={img('location.png', 500)}
+            src={img('location.jpg', 500)}
             alt="Find our location on Google Maps"
             loading="lazy"
             className="w-48 rounded-xl"
