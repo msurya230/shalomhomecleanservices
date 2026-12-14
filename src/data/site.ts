@@ -4,7 +4,7 @@ export const img = (file: string, width: number) =>
   `/.netlify/images?url=/img/${file}&w=${width}&fm=webp&q=80`
 
 export const site = {
-  name: 'Shalom Home Cleaning Services',
+  name: 'Shalom Home Cleaning Services | Vijayawada',
   shortName: 'Shalom Cleaning Services',
   description:
     'Shalom Home Cleaning Services offers professional home deep cleaning, kitchen, bathroom, sofa, office and pest control services. Call 9100146148 to book.',
@@ -38,6 +38,7 @@ export const services = [
     title: 'Home Deep Cleaning',
     icon: '🏠',
     image: 'hero.png',
+    alt="Home cleaning service in Vijayawada",
     description:
       'Top-to-bottom cleaning for apartments, villas and independent houses — floors, walls, fans, windows, kitchen and bathrooms.',
   },
@@ -45,6 +46,7 @@ export const services = [
     title: 'Kitchen Cleaning',
     icon: '🍳',
     image: 'kitchen.png',
+    alt="Kitchen cleaning service in Vijayawada",
     description:
       'Degreasing and sanitising of counters, cabinets, chimney, stove, tiles and appliances for a hygienic kitchen.',
   },
@@ -52,6 +54,7 @@ export const services = [
     title: 'Bathroom Cleaning',
     icon: '🛁',
     image: 'bathroom.png',
+    alt="Bathroom Cleaning service in Vijayawada",
     description:
       'Hard-water stain removal, tile and grout scrubbing and full disinfection of fixtures, mirrors and floors.',
   },
@@ -59,6 +62,7 @@ export const services = [
     title: 'Sofa & Carpet Cleaning',
     icon: '🛋️',
     image: 'sofa.png',
+    alt="Sofa & Carpet Cleaning service in Vijayawada",
     description:
       'Deep shampooing and extraction for sofas, mattresses, carpets and curtains to remove dust, stains and allergens.',
   },
@@ -66,6 +70,7 @@ export const services = [
     title: 'Office Cleaning',
     icon: '🏢',
     image: 'office.png',
+    alt="Office Cleaning service in Vijayawada",
     description:
       'Reliable cleaning for offices, shops, clinics and commercial spaces — one-time or on a regular schedule.',
   },
@@ -73,6 +78,7 @@ export const services = [
     title: 'Window & Glass Cleaning',
     icon: '🪟',
     image: 'window.png',
+    alt="Window & Glass Cleaning service in Vijayawada",
     description:
       'Streak-free cleaning of windows, glass partitions, grills and balcony railings, inside and out.',
   },
@@ -80,6 +86,7 @@ export const services = [
     title: 'Floor Scrubbing & Polishing',
     icon: '✨',
     image: 'floor.png',
+   alt="Floor Scrubbing & Polishing service in Vijayawada",
     description:
       'Machine scrubbing and polishing for marble, granite, vitrified tiles and wooden floors to restore their shine.',
   },
@@ -87,6 +94,7 @@ export const services = [
     title: 'Pest Control',
     icon: '🛡️',
     image: 'pest.png',
+    alt="Pest Control service in Vijayawada",
     description:
       'Safe, effective treatment for cockroaches, ants, termites, mosquitoes and rodents — family and pet friendly.',
   },
@@ -94,6 +102,7 @@ export const services = [
     title: 'Ac Cleaning',
     icon: '🛡️',
     image: 'acclean.png',
+    alt="Ac Cleaning service in Vijayawada",
     description:
       'Keep your home cool and comfortable with our professional AC services. Our trained technicians handle installation, servicing for all major AC brands.',
   },
@@ -136,17 +145,17 @@ export const reasons = [
 ]
 
 export const gallery = [
-  { image: 'hero.png', label: 'Full Home Deep Clean', wide: true },
-  { image: 'kitchen.png', label: 'Kitchen Deep Cleaning' },
-  { image: 'bathroom.png', label: 'Bathroom Cleaning' },
+  { image: 'hero.png', label: 'Full Home Deep Clean', alt="Full Home Deep Clean in Vijayawada",wide: true },
+  { image: 'kitchen.png', label: 'Kitchen Deep Cleaning',alt="Kitchen Deep Cleaning in Vijayawada" },
+  { image: 'bathroom.png', label: 'Bathroom Cleaning',alt="Bathroom Cleaning in Vijayawada"  },
   { image: 'beforeafter.png', label: 'Before & After', wide: true },
-  { image: 'sofa.png', label: 'Sofa Shampooing' },
+  { image: 'sofa.png', label: 'Sofa Shampooing',alt="Sofa Shampooing in Vijayawada"  },
   { image: 'about.png', label: 'Our Professional Team' },
-  { image: 'window.png', label: 'Window Cleaning' },
-  { image: 'floor.png', label: 'Floor Polishing' },
-  { image: 'office.png', label: 'Office Cleaning' },
-  { image: 'pest.png', label: 'Pest Control' },
-  { image: 'acclean.png', label: 'Ac Cleaning' },
+  { image: 'window.png', label: 'Window Cleaning',alt="Window Cleaning in Vijayawada" },
+  { image: 'floor.png', label: 'Floor Polishing',alt="Floor Polishing in Vijayawada"  },
+  { image: 'office.png', label: 'Office Cleaning',alt="Office Cleaning in Vijayawada"  },
+  { image: 'pest.png', label: 'Pest Control',alt="Pest Control in Vijayawada"  },
+  { image: 'acclean.png', label: 'Ac Cleaning',alt="Ac Cleaning in Vijayawada"  },
 ]
 
 // Sample testimonials — replace with real customer reviews.
@@ -154,22 +163,22 @@ export const testimonials = [
   {
     name: 'Priya R.',
     when: '2 months ago',
-    text: 'The team arrived on time and cleaned our 3 BHK flat thoroughly. The kitchen and bathrooms look brand new. Highly recommend Shalom!',
+    text: 'The team Shalom Home clean service of Vijayawada arrived on time and cleaned our 3 BHK flat thoroughly. The kitchen and bathrooms look brand new. Highly recommend Shalom home Clean services!',
   },
   {
     name: 'Suresh K.',
     when: '5 months ago',
-    text: 'Very professional sofa and carpet cleaning at a reasonable price. All the old stains are gone and the room smells fresh.',
+    text: 'Very professional sofa and carpet cleaning at a reasonable price. All the old stains are gone and the room smells fresh and i thank to Shalom home clean services in vijayawada',
   },
   {
     name: 'Anitha M.',
     when: '1 month ago',
-    text: 'We booked a move-in deep clean for our new villa. Every corner, window and fixture was spotless. Polite and hardworking staff.',
+    text: 'We booked shalome home clean services to move-in deep clean for our new villa. Every corner, window and fixture was spotless. Polite and hardworking staff.',
   },
   {
     name: 'Ravi T.',
     when: '3 weeks ago',
-    text: 'Regular office cleaning from Shalom keeps our workplace neat and hygienic. Reliable service and easy to coordinate.',
+    text: 'Regular office cleaning from Shalom clean services keeps our workplace neat and hygienic. Reliable service and easy to coordinate so we recommended shalom home clean services',
   },
 ]
 
