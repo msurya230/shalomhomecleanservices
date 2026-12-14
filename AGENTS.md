@@ -14,7 +14,7 @@ A single-page marketing site for a home cleaning business, built with TanStack S
 
 ## Conventions
 
-- Brand colours are Tailwind theme tokens in `src/styles.css`: `brand-blue`, `brand-blue-dark`, `brand-orange`, `brand-orange-light`, `brand-green`, `brand-ink` and `brand-cream`. Shared classes are `.btn-primary`, `.btn-outline`, `.badge`, `.section-title` and `.splash`.
+- Brand colours are Tailwind theme tokens in `src/styles.css`: `brand-blue`, `brand-blue-dark`, `brand-orange`, `brand-orange-light`, `brand-yellow` (light yellow, used by the back-to-top button), `brand-green`, `brand-ink` and `brand-cream`. Shared classes are `.btn-primary`, `.btn-outline`, `.badge`, `.section-title` and `.splash`.
 - Always reference images through `img(file, width)`. Never link the full-resolution PNGs directly.
 - Elements with `data-reveal` fade in on scroll. The class is added only after hydration, so SSR content is never hidden.
 - Respect `prefers-reduced-motion` for any new animation.
