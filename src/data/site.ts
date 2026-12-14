@@ -12,9 +12,9 @@ export const site = {
   phone1: '8297249672',
   phoneDisplay: '+91 91001 46148',
   whatsapp: '919100146148',
-  hours: ['Mon – Sat: 8:00 AM – 8:00 PM','Sun: 8:00 AM – 8:00 PM'],
+  hours: ['Mon – Sat: 8:00 AM – 9:00 PM','Sunday: 8:00 AM – 9:00 PM'],
   email: 'shalomhc92@gmail.com',
-  serviceArea: 'Homes, apartments, villas & offices in and around Vijayawada city and at your locations',
+  serviceArea: 'Homes, apartments, villas & offices in all around Vijayawada city and at your preferable locations',
 }
 
 export const nav = [
@@ -38,7 +38,7 @@ export const services = [
     title: 'Home Deep Cleaning',
     icon: '🏠',
     image: 'hero.png',
-    alt="Home cleaning service in Vijayawada",
+    alt: "Home cleaning service in Vijayawada",
     description:
       'Top-to-bottom cleaning for apartments, villas and independent houses — floors, walls, fans, windows, kitchen and bathrooms.',
   },
@@ -46,7 +46,7 @@ export const services = [
     title: 'Kitchen Cleaning',
     icon: '🍳',
     image: 'kitchen.png',
-    alt="Kitchen cleaning service in Vijayawada",
+    alt: "Kitchen cleaning service in Vijayawada",
     description:
       'Degreasing and sanitising of counters, cabinets, chimney, stove, tiles and appliances for a hygienic kitchen.',
   },
@@ -54,7 +54,7 @@ export const services = [
     title: 'Bathroom Cleaning',
     icon: '🛁',
     image: 'bathroom.png',
-    alt="Bathroom Cleaning service in Vijayawada",
+    alt : "Bathroom Cleaning service in Vijayawada",
     description:
       'Hard-water stain removal, tile and grout scrubbing and full disinfection of fixtures, mirrors and floors.',
   },
@@ -62,7 +62,7 @@ export const services = [
     title: 'Sofa & Carpet Cleaning',
     icon: '🛋️',
     image: 'sofa.png',
-    alt="Sofa & Carpet Cleaning service in Vijayawada",
+    alt : "Sofa & Carpet Cleaning service in Vijayawada",
     description:
       'Deep shampooing and extraction for sofas, mattresses, carpets and curtains to remove dust, stains and allergens.',
   },
@@ -70,7 +70,7 @@ export const services = [
     title: 'Office Cleaning',
     icon: '🏢',
     image: 'office.png',
-    alt="Office Cleaning service in Vijayawada",
+    alt: "Office Cleaning service in Vijayawada",
     description:
       'Reliable cleaning for offices, shops, clinics and commercial spaces — one-time or on a regular schedule.',
   },
@@ -78,7 +78,7 @@ export const services = [
     title: 'Window & Glass Cleaning',
     icon: '🪟',
     image: 'window.png',
-    alt="Window & Glass Cleaning service in Vijayawada",
+    alt: "Window & Glass Cleaning service in Vijayawada",
     description:
       'Streak-free cleaning of windows, glass partitions, grills and balcony railings, inside and out.',
   },
@@ -86,7 +86,7 @@ export const services = [
     title: 'Floor Scrubbing & Polishing',
     icon: '✨',
     image: 'floor.png',
-   alt="Floor Scrubbing & Polishing service in Vijayawada",
+   alt: "Floor Scrubbing & Polishing service in Vijayawada",
     description:
       'Machine scrubbing and polishing for marble, granite, vitrified tiles and wooden floors to restore their shine.',
   },
@@ -94,7 +94,7 @@ export const services = [
     title: 'Pest Control',
     icon: '🛡️',
     image: 'pest.png',
-    alt="Pest Control service in Vijayawada",
+    alt: "Pest Control service in Vijayawada",
     description:
       'Safe, effective treatment for cockroaches, ants, termites, mosquitoes and rodents — family and pet friendly.',
   },
@@ -102,7 +102,7 @@ export const services = [
     title: 'Ac Cleaning',
     icon: '🛡️',
     image: 'acclean.png',
-    alt="Ac Cleaning service in Vijayawada",
+    alt: "Ac Cleaning service in Vijayawada",
     description:
       'Keep your home cool and comfortable with our professional AC services. Our trained technicians handle installation, servicing for all major AC brands.',
   },
@@ -145,17 +145,17 @@ export const reasons = [
 ]
 
 export const gallery = [
-  { image: 'hero.png', label: 'Full Home Deep Clean', alt="Full Home Deep Clean in Vijayawada",wide: true },
-  { image: 'kitchen.png', label: 'Kitchen Deep Cleaning',alt="Kitchen Deep Cleaning in Vijayawada" },
-  { image: 'bathroom.png', label: 'Bathroom Cleaning',alt="Bathroom Cleaning in Vijayawada"  },
+  { image: 'hero.png', label: 'Full Home Deep Clean', alt: "Full Home Deep Clean in Vijayawada",wide: true },
+  { image: 'kitchen.png', label: 'Kitchen Deep Cleaning',alt: "Kitchen Deep Cleaning in Vijayawada" },
+  { image: 'bathroom.png', label: 'Bathroom Cleaning',alt: "Bathroom Cleaning in Vijayawada"  },
   { image: 'beforeafter.png', label: 'Before & After', wide: true },
-  { image: 'sofa.png', label: 'Sofa Shampooing',alt="Sofa Shampooing in Vijayawada"  },
+  { image: 'sofa.png', label: 'Sofa Shampooing',alt: "Sofa Shampooing in Vijayawada"  },
   { image: 'about.png', label: 'Our Professional Team' },
-  { image: 'window.png', label: 'Window Cleaning',alt="Window Cleaning in Vijayawada" },
-  { image: 'floor.png', label: 'Floor Polishing',alt="Floor Polishing in Vijayawada"  },
-  { image: 'office.png', label: 'Office Cleaning',alt="Office Cleaning in Vijayawada"  },
-  { image: 'pest.png', label: 'Pest Control',alt="Pest Control in Vijayawada"  },
-  { image: 'acclean.png', label: 'Ac Cleaning',alt="Ac Cleaning in Vijayawada"  },
+  { image: 'window.png', label: 'Window Cleaning',alt: "Window Cleaning in Vijayawada" },
+  { image: 'floor.png', label: 'Floor Polishing',alt: "Floor Polishing in Vijayawada"  },
+  { image: 'office.png', label: 'Office Cleaning',alt: "Office Cleaning in Vijayawada"  },
+  { image: 'pest.png', label: 'Pest Control',alt: "Pest Control in Vijayawada"  },
+  { image: 'acclean.png', label: 'Ac Cleaning',alt: "Ac Cleaning in Vijayawada"  },
 ]
 
 // Sample testimonials — replace with real customer reviews.
