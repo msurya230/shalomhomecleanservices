@@ -172,7 +172,7 @@ function Hero() {
       <div className="mx-auto w-full max-w-7xl px-5">
         <div className="max-w-2xl">
           <span className="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-orange-light/40 bg-brand-orange/20 px-4 py-1.5 text-sm font-semibold text-brand-orange-light">
-            ⭐ Trusted Home Cleaning Experts
+            ⭐ Trusted Home Cleaning Experts in all over Vijayawada
           </span>
           <h1 className="font-display text-5xl font-extrabold leading-[1.05] sm:text-6xl lg:text-7xl">
             Sparkling Clean Homes,{' '}
@@ -180,9 +180,9 @@ function Hero() {
             <span className="text-brand-green">Living.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-white/85">
-            Shalom Home Cleaning Services delivers professional deep cleaning
-            for homes, kitchens, bathrooms, sofas and offices — with trained
-            staff, safe products and spotless results every time.
+            Our Shalom Home Cleaning Services in Vijayawada We were delivering professional deep cleaning
+            for homes, kitchens, bathrooms, sofas and offices — with trained and Top rated
+            staff with Quality services provided to our clients, safe products and spotless results every time .
           </p>
           <div className="mt-9 flex flex-wrap gap-4">
             <a href="#contact" className="btn-primary">
@@ -232,13 +232,12 @@ function About() {
         <div data-reveal>
           <span className="badge">About Us</span>
           <h2 className="section-title mt-4">
-            Your Trusted <span className="splash">Cleaning</span> Partner
+            Your Trusted <span className="splash">Cleaning</span> Partner in Vijayawada
           </h2>
           <p className="mt-6 text-slate-600">
             At Shalom Home Cleaning Services, we believe a clean home brings
-            peace — that’s what <em>Shalom</em> means. We deliver professional
-            deep cleaning and pest control for homes, apartments, villas,
-            offices and commercial spaces.
+            peace and healthy life — at your home based on our Shalom home clean services in Vijayawada, that’s what <em>Shalom home clean services </em> means. 
+            We deliver our services of professional deep cleaning and pest control for homes, apartments, villas, offices and commercial spaces all over vijayawada.
           </p>
           <p className="mt-4 text-slate-600">
             Our trained professionals use eco-friendly products and modern
@@ -464,7 +463,7 @@ function Reviews() {
             What Our <span className="text-brand-blue">Clients Say</span>
           </h2>
           <p className="mt-4 text-slate-600">
-            Happy homes and happy families are our best advertisement.
+              Shalom Home Cleaning Services is proud to share real reviews from real customers who trust us-because Happy homes and happy families are our best advertisement!
           </p>
         </div>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
@@ -523,7 +522,7 @@ function Contact() {
             Book Your <span className="splash">Service</span>
           </h2>
           <p className="mt-4 text-slate-600">
-            Tell us what needs cleaning — we’ll call back with a free quote.
+            Tell us what needs cleaning — we’ll call back with a free quote with in 30 minutes.
           </p>
         </div>
         <div className="grid gap-10 lg:grid-cols-5">
@@ -590,8 +589,8 @@ function Footer() {
             className="w-48 rounded-xl"
           />
           <p className="mt-4 text-sm">
-            Professional home deep cleaning, office cleaning and pest control
-            that leaves your spaces spotless, safe and peaceful.
+            Shalom Home Cleaning Services is one of Vijayawada's top choices for home deep cleaning, office cleaning, pest control, and AC cleaning—
+            delivering a spotless, safe, peaceful, and healthy environment with top-rated staff.
           </p>
         <div class="mt-8 border-t border-white/15 pt-6"><p class="font-semibold">Follow Us</p><ul class="flex flex-wrap gap-3 mt-3" aria-label="Follow us on social media"><li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (opens in a new tab)" title="Facebook" class="grid h-11 w-11 place-items-center rounded-full bg-white/15 text-white ring-1 ring-white/20 transition hover:-translate-y-0.5 hover:ring-transparent motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:bg-[#1877F2]"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07Z"></path></svg></a></li>
         <li><a href="https://www.instagram.com/shalomhomecleaning?utm_source=qr&gwpx=MWw2MmtkeWZxMGhpeQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" title="Instagram" class="grid h-11 w-11 place-items-center rounded-full bg-white/15 text-white ring-1 ring-white/20 transition hover:-translate-y-0.5 hover:ring-transparent motion-reduce:transition-none motion-reduce:hover:translate-y-0 hover:bg-gradient-to-tr hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF]"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16ZM12 0C8.74 0 8.33.01 7.05.07 2.7.27.27 2.69.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98 1.28.06 1.69.07 4.95.07s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95C23.73 2.7 21.31.27 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32ZM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88Z"></path></svg></a></li>
@@ -627,7 +626,7 @@ function Footer() {
         <div>
           <h4 className="font-display text-lg font-bold text-white">Contact Us</h4>
           <ul className="mt-4 space-y-2 text-sm">
-            <li> 🏠 1551,New Rajiv Nagar,Ajith Singh Nagar, Vijayawada, Andhra Pradesh-520015
+            <li> 🏠 Near Vishal mega Mart,Ajith Singh Nagar, Vijayawada, Andhra Pradesh-520015
             </li>            
             <li>
               📞 <a href={`tel:${site.phone}`} className="hover:text-brand-orange-light">{site.phoneDisplay}</a>
@@ -636,7 +635,7 @@ function Footer() {
               <li key={h}>🕗 {h}</li>
             ))}
           </ul>
-        <a href="https://www.google.com/maps/place/16%C2%B033'17.6%22N+80%C2%B039'04.0%22E/@16.5563082,80.6477851,17z/data=!4m4!3m3!8m2!3d16.5548889!4d80.6511111?hl=en&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank"  rel="noopener noreferrer" > 
+        <a href="https://www.google.com/maps/place/Shalom+Home+%2F+House+Cleaning+Services+in+vijayawada/@16.5463085,80.6382502,20.53z/data=!4m14!1m7!3m6!1s0x3a35ef54797a4d37:0xa41a2b283a8b21e0!2sShalom+Home+%2F+House+Cleaning+Services+in+vijayawada!8m2!3d16.5462918!4d80.6384274!16s%2Fg%2F11_28vvkqw!3m5!1s0x3a35ef54797a4d37:0xa41a2b283a8b21e0!8m2!3d16.5462918!4d80.6384274!16s%2Fg%2F11_28vvkqw?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank"  rel="noopener noreferrer" > 
          <img
             src={img('location.png', 500)}
             alt="Find our location on Google Maps"
@@ -648,7 +647,7 @@ function Footer() {
       <div className="mx-auto mt-12 flex max-w-7xl flex-col items-center justify-between gap-2 border-t border-white/10 px-5 pt-6 text-xs sm:flex-row">
         <p>© {new Date().getFullYear()} {site.name}. All Rights Reserved.</p>
         <p>
-          Made with <span className="text-brand-orange">♥</span> for clean &  peaceful homes
+         Caring with<span className="text-brand-orange">♥</span>for clean and peaceful homes in Vijayawada
         </p>
       </div>
     </footer>
