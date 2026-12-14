@@ -655,8 +655,37 @@ function Footer() {
 }
 
 function FloatingButtons() {
+  const [showTop, setShowTop] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setShowTop(window.scrollY > 400)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  const scrollToTop = () => {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' })
+  }
+
   return (
-    <div className="fixed right-5 bottom-5 z-40 flex flex-col gap-3">
+    <div className="fixed right-5 bottom-5 z-40 flex flex-col items-center gap-3">
+      <button
+        type="button"
+        onClick={scrollToTop}
+        aria-label="Back to top"
+        title="Back to top"
+        tabIndex={showTop ? 0 : -1}
+        aria-hidden={!showTop}
+        className={`grid h-12 w-12 place-items-center rounded-full border border-yellow-300 bg-brand-yellow text-brand-ink shadow-xl transition hover:scale-110 hover:bg-yellow-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-yellow-400 motion-reduce:transition-none ${
+          showTop ? 'opacity-100' : 'pointer-events-none translate-y-3 opacity-0'
+        }`}
+      >
+        <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7" />
+        </svg>
+      </button>
       <a
         href={`https://wa.me/${site.whatsapp}`}
         target="_blank"
